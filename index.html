@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanay Saksena — Cybersecurity & Cloud Professional</title>
+  <meta name="description" content="Tanay Saksena — CEH, Cyber Forensic Investigator, AWS Academy Educator, Cybersecurity Career Mentor. 8+ years across Ethical Hacking, Forensics, Cloud, DevOps, OSINT, and Training." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🕵️</text></svg>">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              300: '#86efac',
+              400: '#4ade80',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+              800: '#166534',
+              900: '#14532d'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    /* Cyber grid background */
+    .cyber-grid {
+      background-image:
+        linear-gradient(rgba(34, 197, 94, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(34, 197, 94, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px, 24px 24px;
+      background-position: -1px -1px, -1px -1px;
+    }
+    /* Subtle scanline effect */
+    .scanline {
+      background-image: repeating-linear-gradient(
+        to bottom,
+        rgba(20, 83, 45, 0.15),
+        rgba(20, 83, 45, 0.15) 1px,
+        transparent 2px,
+        transparent 4px
+      );
+    }
+    /* Monospace headings for terminal vibe */
+    h1, h2, h3 { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; letter-spacing: 0.02em; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-primary-500/20 selection:text-primary-200">
+  <header class="sticky top-0 z-40 backdrop-blur bg-slate-950/70 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2 font-semibold text-slate-100">
+        <span class="text-primary-400">🕵️</span>
+        <span>Tanay Saksena</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-primary-300">About</a>
+        <a href="#skills" class="hover:text-primary-300">Skills</a>
+        <a href="#services" class="hover:text-primary-300">Services</a>
+        <a href="#training" class="hover:text-primary-300">Training</a>
+        <a href="#certs" class="hover:text-primary-300">Certifications</a>
+        <a href="#testimonials" class="hover:text-primary-300">Testimonials</a>
+        <a href="#contact" class="hover:text-primary-300">Contact</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-slate-700 hover:bg-slate-800">
+        <span class="sr-only">Menu</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+          <path fill-rule="evenodd" d="M3.75 6.75A.75.75 0 0 1 4.5 6h15a.75.75 0 0 1 0 1.5h-15a.75.75 0 0 1-.75-.75zm0 5.25A.75.75 0 0 1 4.5 11h15a.75.75 0 0 1 0 1.5h-15a.75.75 0 0 1-.75-.75zm0 5.25A.75.75 0 0 1 4.5 16h15a.75.75 0 0 1 0 1.5h-15a.75.75 0 0 1-.75-.75z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </div>
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-800">
+      <div class="px-4 py-3 grid gap-3 text-sm">
+        <a href="#about" class="hover:text-primary-300">About</a>
+        <a href="#skills" class="hover:text-primary-300">Skills</a>
+        <a href="#services" class="hover:text-primary-300">Services</a>
+        <a href="#training" class="hover:text-primary-300">Training</a>
+        <a href="#certs" class="hover:text-primary-300">Certifications</a>
+        <a href="#testimonials" class="hover:text-primary-300">Testimonials</a>
+        <a href="#contact" class="hover:text-primary-300">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="relative overflow-hidden">
+      <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-br from-primary-900/30 via-slate-950 to-black"></div>
+      <div aria-hidden="true" class="absolute inset-0 cyber-grid opacity-50 mix-blend-screen"></div>
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-primary-700/25 blur-3xl"></div>
+      <div class="max-w-6xl mx-auto px-4 pt-16 pb-24 relative">
+        <div class="grid md:grid-cols-2 md:items-center gap-10">
+          <div>
+            <span class="inline-flex items-center gap-2 text-primary-300 text-sm tracking-wide uppercase">
+              <span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span>
+              Cybersecurity • Cloud • Forensics • DevOps
+            </span>
+            <h1 class="mt-4 text-4xl md:text-5xl font-semibold leading-tight">
+              Tanay Saksena
+            </h1>
+            <p class="mt-4 text-slate-300 max-w-xl">
+              EC-Council CEH, Cyber Forensic Investigator, AWS Academy Educator, and Cybersecurity Career Mentor with 8+ years across Ethical Hacking, Digital Forensics, OSINT, Cloud, DevOps, and Training.
+            </p>
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-primary-600 hover:bg-primary-500 text-white ring-1 ring-primary-500/40 shadow-[0_0_24px_rgba(34,197,94,0.25)]">
+                Contact Me
+              </a>
+              <a href="#about" class="inline-flex items-center gap-2 px-4 py-2 rounded border border-primary-700/50 hover:bg-slate-900/60 text-primary-200">
+                Learn More
+              </a>
+            </div>
+            <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+              <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline">
+                <div class="text-2xl font-semibold">80+</div>
+                <div class="text-xs text-slate-400">Projects Delivered</div>
+              </div>
+              <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline">
+                <div class="text-2xl font-semibold">1000s</div>
+                <div class="text-xs text-slate-400">Learners Trained</div>
+              </div>
+              <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline">
+                <div class="text-2xl font-semibold">8+ yrs</div>
+                <div class="text-xs text-slate-400">Experience</div>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-square rounded-2xl bg-gradient-to-br from-slate-900 to-black border border-primary-700/40 flex items-center justify-center text-7xl shadow-[0_0_40px_rgba(34,197,94,0.15)]">
+              🕵️
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid lg:grid-cols-3 gap-10">
+          <div class="lg:col-span-2">
+            <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> About Me</h2>
+            <p class="mt-4 text-slate-300">
+              I am Tanay Saksena, an EC-Council Certified Ethical Hacker (CEH), Cyber Forensic Investigator, AWS Academy Educator, and Cybersecurity Career Mentor with over 8 years of experience in cybersecurity, cloud computing, OSINT, DevOps, and IT training.
+            </p>
+            <p class="mt-3 text-slate-300">
+              Throughout my career, I have contributed to over 80 successful projects and trained thousands of students, professionals, and corporate teams. My expertise spans penetration testing, network defense, malware analysis, digital forensics investigations, cloud architecture, and secure DevOps practices. My forensic work aligns with IT Act 2000 and Section 65B of the Indian Evidence Act for electronic evidence admissibility.
+            </p>
+            <p class="mt-3 text-slate-300">
+              As an educator and mentor, I deliver practical, career-oriented training that bridges academics and industry through specialized workshops and certification-focused programs in AWS Cloud, DevOps, Linux, Python, OSINT, and cybersecurity. I emphasize real-world scenarios, hands-on labs, and problem-solving for industry readiness.
+            </p>
+            <p class="mt-3 text-slate-300">
+              I also provide consulting in cyber forensics, cloud security, OSINT-based investigations, institutional infrastructure security, and cybersecurity career mentoring. My mission is to empower the next generation of cybersecurity and cloud professionals with the right knowledge, skills, and industry exposure.
+            </p>
+          </div>
+          <aside class="space-y-3">
+            <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+              <div class="text-sm text-slate-400">Primary Focus</div>
+              <div class="mt-1 font-medium">Secure Cloud, Forensics, Offensive Security, Training</div>
+            </div>
+            <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+              <div class="text-sm text-slate-400">Location</div>
+              <div class="mt-1 font-medium">India • Available for remote & onsite</div>
+            </div>
+            <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+              <div class="text-sm text-slate-400">Engagements</div>
+              <div class="mt-1 font-medium">Consulting • Training • Mentoring</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> Key Skills</h2>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Ethical Hacking (CEH)</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Digital Forensics & Section 65B compliance</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">OSINT & Cybercrime Investigation</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">AWS Cloud Architecture & Security</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">DevOps: Docker, Jenkins, Git, CI/CD</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Linux & Server Hardening</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Threat Intelligence</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Web Application Security</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Python Automation</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Incident Response</div>
+          <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Cybersecurity Training & Mentoring</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> Consulting & Services</h2>
+        <div class="mt-6 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <div class="text-lg font-medium">Penetration Testing</div>
+            <p class="mt-2 text-slate-300">Web, network, and infrastructure assessments with detailed reports and remediation guidance.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <div class="text-lg font-medium">Digital Forensics & IR</div>
+            <p class="mt-2 text-slate-300">Malware analysis, evidence acquisition, chain of custody, and admissibility under Section 65B.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <div class="text-lg font-medium">Cloud Security (AWS)</div>
+            <p class="mt-2 text-slate-300">Architecture reviews, hardening, access controls, and compliance-ready designs.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <div class="text-lg font-medium">Secure DevOps</div>
+            <p class="mt-2 text-slate-300">CI/CD security, container hardening, secrets management, and SDLC best practices.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <div class="text-lg font-medium">OSINT Investigations</div>
+            <p class="mt-2 text-slate-300">Threat intel, cybercrime investigations, and digital footprint analysis.</p>
+          </div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <div class="text-lg font-medium">Security Mentoring</div>
+            <p class="mt-2 text-slate-300">Career guidance, interview prep, and role-based skill paths for cybersecurity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="training" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> Training & Workshops</h2>
+        <p class="mt-3 text-slate-300 max-w-3xl">
+          Certification-oriented programs and hands-on labs in AWS Cloud, DevOps, Linux, Python, OSINT, and cybersecurity. Designed to bridge the gap between academia and industry with practical, project-led learning.
+        </p>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">AWS Cloud Fundamentals to Advanced</div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">DevOps with Docker, Jenkins, and CI/CD</div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Linux Administration & Hardening</div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Python for Security & Automation</div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">OSINT & Threat Intelligence</div>
+          <div class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">Ethical Hacking & Web App Security</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certs" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> Certifications</h2>
+        <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <figure class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <img src="./Screenshot from 2025-11-16 22-48-09.png" alt="Certification - Screenshot from 2025-11-16 22-48-09" class="w-full h-56 object-contain rounded" />
+          </figure>
+          <figure class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <img src="./Screenshot from 2025-11-16 22-55-28.png" alt="Certification - Screenshot from 2025-11-16 22-55-28" class="w-full h-56 object-contain rounded" />
+          </figure>
+          <figure class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <img src="./Screenshot from 2025-11-16 23-25-52.png" alt="Certification - Screenshot from 2025-11-16 23-25-52" class="w-full h-56 object-contain rounded" />
+          </figure>
+          <figure class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <img src="./cyber career mentor.png" alt="Certification - cyber career mentor" class="w-full h-56 object-contain rounded" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> Testimonials</h2>
+        <div class="mt-6 grid md:grid-cols-2 gap-5">
+          <figure class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <blockquote class="text-slate-200 italic">“Best mentor highly recommend, deep knowledge about everything related to developments. Great work.”</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-400">— Chandan Soni</figcaption>
+          </figure>
+          <figure class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <blockquote class="text-slate-200 italic">“Tanay is an experienced and talented colleague; he creates amazing experiences for everyone working at the company.”</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-400">— Kapil Gautam</figcaption>
+          </figure>
+          <figure class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <blockquote class="text-slate-200 italic">“The hands-on labs, real case studies, and personal mentoring by Tanay Sir helped me build actual skills instead of just theory. He truly cares about the career growth of each student.”</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-400">— Ashutosh</figcaption>
+          </figure>
+          <figure class="p-5 rounded-xl bg-slate-900/60 border border-slate-800 scanline hover:border-primary-700/40 transition-colors">
+            <blockquote class="text-slate-200 italic">“Tanay conducted a 4-day workshop on Ethical Hacking and Cyber Forensics at our college. The feedback from students was excellent, and the sessions were packed with real demonstrations.”</blockquote>
+            <figcaption class="mt-3 text-sm text-slate-400">— Gurukul Mahila Mahavidyalaya</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-20 border-t border-slate-800">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-semibold text-primary-300 inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-400"></span> Contact</h2>
+        <p class="mt-3 text-slate-300 max-w-2xl">Open to consulting, training, and mentoring engagements. Feel free to reach out.</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-4">
+          <a href="mailto:tanaysaksena@gmail.com" class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 hover:border-primary-600 scanline transition-colors">📧 Email</a>
+          <a href="https://www.linkedin.com/in/tanay-saksena/" target="_blank" rel="noopener" class="p-4 rounded-lg bg-slate-900/60 border border-slate-800 hover:border-primary-600 scanline transition-colors">🔗 LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 border-t border-slate-800 text-center text-sm text-slate-400">
+    <div class="max-w-6xl mx-auto px-4">
+      © <span id="year"></span> Tanay Saksena. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+    const btn = document.getElementById('menuBtn');
+    const nav = document.getElementById('mobileNav');
+    if (btn && nav) btn.addEventListener('click', () => nav.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
